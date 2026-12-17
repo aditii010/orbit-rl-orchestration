@@ -108,7 +108,7 @@ the recorded traces, and shows every agent call, its cost and the final score.
 ## Quick start
 
 ```bash
-git clone <this-repo-url> orbit-rl-orchestration
+git clone https://github.com/aditii010/orbit-rl-orchestration.git
 cd orbit-rl-orchestration
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
