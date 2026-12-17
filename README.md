@@ -18,6 +18,9 @@ evaluated in a simulator and on recorded runs of real language models.
 
 </div>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orbit-dark.svg"><img alt="Double DQN mean return 0.189 vs 0.173 for the best hand-written rule, 9.3 percent higher, over 10,000 simulated tasks" src="assets/card-orbit-light.svg" width="100%"></picture>
+
+
 <p align="center"><img src="report/img/shot_full.jpg" width="90%" alt="ORBIT dashboard"></p>
 
 ---
