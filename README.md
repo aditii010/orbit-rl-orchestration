@@ -166,3 +166,8 @@ docs/         pre-registered design documents and run logs
 ## Author
 
 **Aditi Sikarwar** · B.E. Electronics and Communication Engineering, Thapar Institute of Engineering and Technology
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
